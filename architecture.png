@@ -1,0 +1,15 @@
+                      Internet
+                          │
+                          ▼
+                 Cloudflare Tunnel
+                          │
+                          ▼
+                    Dograh UI/API
+                          │
+                    Docker Compose
+       ┌─────────────┬──────────────┬──────────────┐
+       ▼             ▼              ▼              ▼
+   Dograh UI     Dograh API     PostgreSQL      Redis
+                                      │
+                                      ▼
+                                   MinIO
